@@ -1,4 +1,0 @@
-test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,Subtotal 651.00,Subtotal showed 651.00,Pass,screenshots/T01.png
-T02,Missing or empty input,No products found and subtotal 0.00,No products found and subtotal 0.00,Pass,screenshots/T02.png
-T03,Constraint violation,Quantity stays at stock limit,Quantity stayed 1 and showed Only 1 in stock,Pass,screenshots/T03.png
